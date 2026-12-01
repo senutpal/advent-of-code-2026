@@ -6,4 +6,4 @@
 
 | Day | Problem    | Solution                            | Stars |
 | :-- | :--------- | :---------------------------------- | :---: |
-| 01  | Dusty Shed | [Problem 1](./Problem%201/main.cpp) |  ★ ★  |
+| 01  | [Dusty Shed](https://adventofcode.com/2026/day/1) | [Problem 1](./Problem%201/main.cpp) |  ★ ★  |
