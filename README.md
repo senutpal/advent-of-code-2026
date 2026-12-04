@@ -4,7 +4,8 @@
 
 ---
 
-| Day | Problem    | Solution                            | Stars |
-| :-- | :--------- | :---------------------------------- | :---: |
-| 01  | [Dusty Shed](https://adventofcode.com/2026/day/1) | [Day 1](./Day%201/main.cpp) |  ★ ★  |
+| Day | Problem                                                     | Solution                    | Stars |
+| :-- | :---------------------------------------------------------- | :-------------------------- | :---: |
+| 01  | [Dusty Shed](https://adventofcode.com/2026/day/1)           | [Day 1](./Day%201/main.cpp) |  ★ ★  |
 | 02  | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | [Day 2](./Day%202/main.cpp) |  ★ ★  |
+| 03  | [Foggy Forest](https://adventofcode.com/2026/day/3)         | [Day 3](./Day%203/main.cpp) |  ★ ★  |
